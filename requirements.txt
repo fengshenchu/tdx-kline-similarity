@@ -1,0 +1,7 @@
+--index-url https://mirrors.aliyun.com/pypi/simple 
+pytdx
+pandas
+numpy
+fastdtw
+scikit-learn
+gradio

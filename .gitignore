@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter/IPython
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+
+# Local cache for this project
+stock_cache/
+sim_cache/
+
+# Shelve DB files (may have various extensions)
+*.db
+*.dat
+*.bak
+*.dir
